@@ -1,4 +1,4 @@
-
+![](http://www.soulcooool.com/wp-content/uploads/2018/11/20181127031828324.jpg)
 安卓手机端，GooglePlay自行搜索：BifrostV 或 V2rayNG 
 
 苹果IOS客户端设置太麻烦，有 kitsunebi，Pepi (ShadowRay)等，自行研究吧。
