@@ -2,6 +2,10 @@
 
 ↑↑关注公众号↑↑
 
+狩酷乐享 www.soulcooool.com
+
+关注互联网IT运维技术、区块链社区应用、SEO优化、站长服务器运营技术及游戏动漫电影等资源分享，www.soulcooool.com网站建设运营优化，同时为同好者提供足球赛事分析，私人博客站点比较任性。
+
 安卓手机端，GooglePlay自行搜索：BifrostV 或 V2rayNG 
 
 苹果IOS客户端设置太麻烦，有 kitsunebi，Pepi (ShadowRay)等，自行研究吧。
