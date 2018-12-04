@@ -1,14 +1,4 @@
-![](http://www.soulcooool.com/wp-content/uploads/2018/11/20181127031828324.jpg)
 
-↑↑关注公众号↑↑
-
-狩酷乐享 www.soulcooool.com
-
-关注互联网IT运维技术、区块链社区应用、SEO优化、站长服务器运营技术及游戏动漫电影等资源分享，www.soulcooool.com网站建设运营优化，同时为同好者提供足球赛事分析，私人博客站点比较任性。
-
-安卓手机端，GooglePlay自行搜索：BifrostV 或 V2rayNG 
-
-苹果IOS客户端设置太麻烦，有 kitsunebi，Pepi (ShadowRay)等，自行研究吧。
 
 10月18日 日本-V2R-A
 
@@ -47,8 +37,5 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIueLqemFt1Yy5Y2w5bqmQTEyMDMiLA0KICAiYWRk
 
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIueLqemFt1Yy5rOV5Zu9QjEyMDMiLA0KICAiYWRkIjogIjUxLjY4LjI5Ljg3IiwNCiAgInBvcnQiOiAiMTY1OTYiLA0KICAiaWQiOiAiMDgzMWFjMWQtM2YwMy00MDQ3LThmZDEtMjE5ZGRlOGVhZTNlIiwNCiAgImFpZCI6ICI2NCIsDQogICJuZXQiOiAia2NwIiwNCiAgInR5cGUiOiAic3J0cCIsDQogICJob3N0IjogIiIsDQogICJwYXRoIjogIiIsDQogICJ0bHMiOiAiIg0KfQ==
 
-微信扫码随缘赞助
-
-![](http://www.soulcooool.com/wp-content/uploads/2018/11/20181127032034808.png)
 
 ![](http://www.soulcooool.com/wp-content/uploads/2018/11/20181127034822516.jpg)
