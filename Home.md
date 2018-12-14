@@ -4,6 +4,8 @@
 
 樱云.com  （直接复制中文域名）注册送100G 每日签到送1-5G
 
+良辰云.app  （同上）
+
 普通用户完全够用了！
 
 ![红包](http://wx1.sinaimg.cn/mw690/0065S4wXgy1fxzs6qdq6ej309g0e7dh7.jpg)
