@@ -2,9 +2,11 @@
 
 公益站：
 
-樱云.com  （直接复制中文域名）注册送100G 每日签到送1-5G
+https://樱云.com     注册送100G 每日签到送1-5G
 
-良辰云.app  （同上）
+https://www.ji123.xyz/    注册送100G 每日签到送1-5G
+
+https://良辰云.app   
 
 良辰邀请码：
 qgHUSXfX2HwNcb7fNsC3Gq2squWvbliA
