@@ -2,11 +2,11 @@
 
 公益站：
 
-樱云.com     注册送100G 每日签到送1-5G （失效）
+https://樱云.com     注册送100G 每日签到送1-5G （失效）
 
-www.ji123.xyz    注册送100G 每日签到送1-5G
+https://www.ji123.xyz    注册送100G 每日签到送1-5G
 
-良辰云.app   
+https://良辰云.app   
 
 良辰邀请码：
 qgHUSXfX2HwNcb7fNsC3Gq2squWvbliA
