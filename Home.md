@@ -4,9 +4,9 @@
 
 樱云#com     (直接复制中文域名)注册送100G 每日签到送1-5G （失效）
 
-www#ji123#xyz    注册送100G 每日签到送1-5G
+www#ji123#xyz      注册送100G 每日签到送1-5G
 
-良辰云#app   (直接复制中文域名)
+良辰云#app      (直接复制中文域名)
 
 良辰邀请码：
 qgHUSXfX2HwNcb7fNsC3Gq2squWvbliA
