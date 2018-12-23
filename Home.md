@@ -2,7 +2,11 @@
 
 **公益站：（_自行替换成. ）**
 
-**www_ji123_xyz**   注册送100G 每日签到送1-5G
+**www_ji123_xyz**   注册送100G 每日签到送1-5G 
+
+kiwifree.pw
+
+lisuanlaoji.me
 
 **良辰云_app**      (直接复制中文域名)注册送10G
 
