@@ -33,7 +33,6 @@ d6DZ9GcrabLb4J5pyVKZ74VaKIG2xVR2
 
 ![红包](http://wx1.sinaimg.cn/mw690/0065S4wXgy1fxzs6qdq6ej309g0e7dh7.jpg)
 
-**支付宝搜索 565126230 领红包每天一次！**
 
 
  
