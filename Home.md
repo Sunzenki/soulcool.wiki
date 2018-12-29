@@ -1,14 +1,12 @@
 **支付宝搜索 565126230 领红包每天一次！**
 
-**公益站：（_自行替换成. ）**
-
-**www_ji123_xyz**   注册送100G 每日签到送1-5G 
+**公益站：**
 
 kiwifree.pw
 
 lisuanlaoji.me
 
-**良辰云_app**      (直接复制中文域名)注册送10G
+良辰云.app      (直接复制中文域名)注册送10G
 
 良辰邀请码：
 qgHUSXfX2HwNcb7fNsC3Gq2squWvbliA
