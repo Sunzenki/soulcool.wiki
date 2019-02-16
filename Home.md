@@ -6,34 +6,14 @@ kiwifree.pw
 
 lisuanlaoji.me
 
-**良辰云.app**    (直接复制中文域名)
+**良辰云.app**    (直接复制中文域名，长期运营老站，比较稳定)
 
 **免费节点更新网：**
 ssray.club
 
 
-良辰邀请码：
-qgHUSXfX2HwNcb7fNsC3Gq2squWvbliA
-	
-kLhs843xDopkpAtEr7FHBuA3wdnA3CPF
-	
-sSUCJvAamYpkhWK4A7wXbmldKnuLZx7S
-	
-uvIvc8PDaFpdYI3nfRiaLmprvqYZMxmt
-	
-aMp5AghuOMhf742FChtyKDFcKDp6A0PH
-	
-4TL1XDn2ZZmPONd19kqb1I1xvkQdBDXd
-	
-KSBNC6Pu3yssGcSREynhetWHHNNA4XmG
-	
-SPFjVKj7rBdUo4JugGUm9LvytLMdo87U
-	
-zcWeq39SZWr0BeeEBVNJEZjDwIG2sHQn
-	
-d6DZ9GcrabLb4J5pyVKZ74VaKIG2xVR2	
+良辰云修改了邀请机制，邀请链接需要购买，有需要的朋友请在公众号内留名赞助5元，本人会代购邀请链接后发送。
 
-普通用户完全够用了！
 
 ![红包](http://wx1.sinaimg.cn/mw690/0065S4wXgy1fxzs6qdq6ej309g0e7dh7.jpg)
 
