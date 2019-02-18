@@ -6,7 +6,7 @@ kiwifree.pw
 
 lisuanlaoji.me
 
-**https://良辰云.app**    (直接复制中文域名，长期运营老站，比较稳定)
+**良辰云.app**    (直接复制中文域名，长期运营老站，比较稳定,注意是前面是https://)
 
 **免费节点更新网：**
 ssray.club
