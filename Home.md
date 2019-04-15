@@ -2,15 +2,13 @@
 
 **免费公益站点：**（一般注册至少送10G，每日签到另送流量，普通用户完全够用）
 
-kiwifree.pw
-
-lisuanlaoji.me
+www.ssrtool.com
 
 **免费节点更新页面：**
 
-https://fangeqiang.com/408.html
+fangeqiang.com/408.html
 
-https://www.lazyman.vip/2018/01/20/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/#SSR%E8%8A%82%E7%82%B9
+www.lazyman.vip/2018/01/20/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/#SSR%E8%8A%82%E7%82%B9
 
 
 收费站点：
