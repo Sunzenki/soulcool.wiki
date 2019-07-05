@@ -12,9 +12,7 @@ https://www.lazyman.vip/2018/01/20/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E9%95%BF
 
 **收费站点：**
 
-https://良辰云.app  
-
-(直接复制中文域名，长期运营老站，比较稳定)
+https://saocaozuo.me  
 
 **注意：请用chrome浏览器打开链接！！！**
 
