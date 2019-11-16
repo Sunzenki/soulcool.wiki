@@ -1,17 +1,12 @@
-
-**免费公益站点：**
-
-https://www.ssrtool.com
-
-
-
-
-
 **收费站点：15元/月 200G流量**
 
 https://saocaozuo.me/auth/register?code=aMp5AghuOMhf742FChtyKDFcKDp6A0PH
 
 (多年老站，稳定靠谱)**免费节点更新页面：**
+
+**免费公益站点：**
+
+https://www.ssrtool.com
 
 https://fangeqiang.com/408.html
 
