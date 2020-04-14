@@ -1,6 +1,6 @@
 **收费站点：15元/月 200G流量**
 
-https://saocaozuo.me/auth/register?code=aMp5AghuOMhf742FChtyKDFcKDp6A0PH
+https://saocaozuo.me/auth/register?code=N2vH
 
 (多年老站，稳定靠谱)**免费节点更新页面：**
 
