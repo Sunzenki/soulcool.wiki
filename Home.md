@@ -1,6 +1,7 @@
 **收费站点：15元/月 200G流量**
 
-https://sub.saocaozuo.me/auth/register?code=N2vH
+https://liangchen.icu
+邀请码：N2vH
 
 (多年老站，稳定靠谱)**免费节点更新页面：**
 
