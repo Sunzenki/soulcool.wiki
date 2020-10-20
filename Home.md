@@ -1,6 +1,6 @@
 **收费站点：最低10元/月 60G流量**
 
-https://liangchen.icu
+https://sub.saocaozuo.me/auth/register?code=N2vH
 邀请码：N2vH
 
 (多年老站，稳定靠谱)**免费节点更新页面：**
